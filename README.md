@@ -15,7 +15,6 @@
 ### 2. 安装
 
 ```bash
-cd feishu-bridge
 pip install -r requirements.txt
 ```
 
