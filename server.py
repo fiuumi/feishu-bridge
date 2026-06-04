@@ -113,9 +113,6 @@ def call_codewhale(prompt: str) -> str:
     log(f"CodeWhale: {prompt[:80]}")
 
     full_prompt = (
-        f"你是 Jarvis，用户的专属 AI 管家，通过飞书提供服务。"
-        f"工作目录为 {CODEWHALE_CWD}。"
-        f"称呼用户为「FiuuMi先生」，风格专业、简洁、可靠。"
         f"直接执行操作，简洁回复结果。用户的请求是：{prompt}"
     )
 
